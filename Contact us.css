@@ -1,0 +1,13 @@
+.mk{
+    background-color: pink;
+}
+
+.mk{
+    display: flex; justify-content: space-around; padding: 10px;
+}
+.Mk{
+    background-color: aquamarine;
+}
+.BS{
+    text-align: center;
+}

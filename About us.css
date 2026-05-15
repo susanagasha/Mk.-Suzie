@@ -1,0 +1,12 @@
+.ns{
+    background-color:aquamarine
+}
+.mk{
+    background-color:pink
+}
+.mk{
+     display: flex; justify-content: space-around; padding: 10px;
+}
+.BE{
+    text-align: center;
+}
